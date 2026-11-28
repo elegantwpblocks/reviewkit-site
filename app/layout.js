@@ -18,6 +18,13 @@ export const metadata = { metadataBase: new URL(BASE), robots: 'index, follow', 
 export default function Layout({ children }) {
     return (<html lang="en"><body className={f.className}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonld) }} />
+        <Script id="microsoft-clarity" strategy="afterInteractive">
+        {`(function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "zkpjoahuif");`}
+        </Script>
         <GoogleTagManager gtmId="GTM-5LKZPHWJ" />
         <CouponBar />
         <a href="#main" className="skip">Skip to content</a>
