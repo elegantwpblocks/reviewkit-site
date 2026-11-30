@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { Manrope } from 'next/font/google';
 import { Star, Btn } from '../components/ui';
 import { CyberMondayBar } from '../components/topbar';
+import { CyberMondayPopup } from '../components/popup';
 import d from '../data.json';
 import { GoogleTagManager } from '@next/third-parties/google';
 const f = Manrope({ subsets: ['latin'], display: 'swap' });
@@ -27,6 +28,7 @@ export default function Layout({ children }) {
         </Script>
         <GoogleTagManager gtmId="GTM-5LKZPHWJ" />
         <CyberMondayBar />
+        <CyberMondayPopup />
         <a href="#main" className="skip">Skip to content</a>
         <header className="nav"><div className="wrap row"><Link href="/" className="logo"><Star />Reviewkit</Link><nav aria-label="Primary">{d.nav.map(n => <Link key={n.href} href={n.href}>{n.label}</Link>)}</nav><div style={{ display: 'flex', gap: '10px', alignItems: 'center' }}><a className="btn ghost" href="https://customers.freemius.com/store/8739" target="_blank" rel="nofollow noreferrer">Account</a><Btn href="/pricing">Get Pro</Btn></div><details className="mobilemenu"><summary aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg></summary><div className="mobilepanel">{d.nav.map(n => <Link key={n.href} href={n.href}>{n.label}</Link>)}<Link href="/docs">Docs</Link></div></details></div></header>
         <main id="main">{children}</main>
