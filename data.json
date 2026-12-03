@@ -98,6 +98,36 @@
     }
   ],
   "changelog": [{
+      "v": "1.2.6",
+      "date": "3 Dec 2026",
+      "items": [
+        ["new", "\u201cView on Trustpilot\u201d link on every review card, linking directly to the original review on Trustpilot"],
+        ["imp", "Review link footer styled to match the dashboard review card"],
+        ["imp", "Review URLs are normalized and validated before output"],
+        ["imp", "Widget builder now previews Pro card styles, review link text and \u201cLink Whole Card\u201d options"],
+        ["dev", "Added `gutensuite/reviewkit/card_template_path` filter to allow custom card templates in Load More and numbered pagination"],
+        ["fix", "Redundant arrow icon showing on the full-card link overlay"],
+        ["rem", "Unused template backup file"],
+        ["imp", "Few minor bug fixes & improvements"]
+      ]
+    },
+    {
+      "v": "1.2.5",
+      "date": "1 Dec 2026",
+      "items": [
+        ["new", "Cyber Monday Deals Notice"],
+        ["imp", "Few minor bug fixes & improvements"]
+      ]
+    },
+    {
+      "v": "1.2.4",
+      "date": "24 Nov 2026",
+      "items": [
+        ["imp", "Tested up to WordPress version 7.2"],
+        ["imp", "Few minor bug fixes & improvements"]
+      ]
+    },
+    {
       "v": "1.2.3",
       "date": "24 Nov 2026",
       "items": [
@@ -201,6 +231,29 @@
     }
   ],
   "proChangelog": [{
+      "v": "1.1.0",
+      "date": "3 Dec 2026",
+      "items": [
+        ["new", "Card Style option in the Widget Builder with a visual picker and live mini previews"],
+        ["new", "Card 2 \u201cDashboard\u201d \u2014 clean card design that matches the Reviewkit dashboard review card"],
+        ["new", "Card 3 \u201cSpotlight\u201d \u2014 modern card with a rating-colored accent bar, ringed avatar, rating badge and hover glow"],
+        ["new", "Card 4 \u201cAurora\u201d \u2014 glass card on an animated aurora glow with a gradient rating score and pull-quote"],
+        ["new", "Aurora Theme setting (Dark / Light) for Card 4"],
+        ["new", "Accent Color setting for Card 4 \u2014 automatic by rating or any custom color"],
+        ["new", "\u201cView on Trustpilot\u201d link on every review card, linking to the original review"],
+        ["new", "Hide Review Link option in Display Settings"],
+        ["new", "Review Link Text option to customize the link label"],
+        ["new", "Link Whole Card option to make the entire review card clickable"],
+        ["new", "Show Reviewer Avatars option for Card 2, Card 3 and Card 4"],
+        ["imp", "All cards support character limit, hide dates, review link options and avatars"],
+        ["imp", "Selected card style is kept in Load More and numbered pagination (requires Reviewkit 1.2.6 or later)"],
+        ["imp", "Card styles are loaded only on widgets that use them"],
+        ["imp", "Dedicated Pro stylesheet pipeline for card styles"],
+        ["fix", "Whole card link not clickable on some themes"],
+        ["imp", "Few minor bug fixes & improvements"]
+      ]
+    },
+    {
       "v": "1.0.0",
       "date": "6 Sep 2025",
       "items": [

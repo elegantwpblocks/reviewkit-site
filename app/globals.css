@@ -840,6 +840,16 @@ section.doctop {
   color: var(--mut)
 }
 
+.tag.dev {
+  background: #fff4e0;
+  color: #9a6b00
+}
+
+.tag.rem {
+  background: #fdeaea;
+  color: #b3261e
+}
+
 /* Changelog: free and Pro lanes */
 .relgrid {
   display: grid;

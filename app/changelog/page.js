@@ -2,7 +2,7 @@ import d from '../../data.json';
 import { Btn } from '../../components/ui';
 import { page } from '../../lib/seo';
 export const metadata = { title: 'Changelog', ...page('/changelog', 'Every Reviewkit release: new widgets, improvements and fixes for the free plugin and Reviewkit Pro.') };
-const label = { new: 'New', imp: 'Improved', fix: 'Fixed' };
+const label = { new: 'New', imp: 'Improved', fix: 'Fixed', dev: 'Developer', rem: 'Removed' };
 const Release = ({ r, free }) => (
   <article className="card rel">
     <header><span className={`pill ver${free ? ' free' : ''}`}>v{r.v}</span><time className="mut sm">{r.date}</time></header>
