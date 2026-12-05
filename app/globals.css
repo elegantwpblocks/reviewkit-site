@@ -1792,6 +1792,31 @@ section.doctop {
   background: #fff
 }
 
+.demo-frame {
+  position: relative
+}
+
+.demo-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #fff;
+  z-index: 1
+}
+
+.demo-loading .spin {
+  animation: demo-spin 0.8s linear infinite;
+  color: var(--mut, #64748b)
+}
+
+@keyframes demo-spin {
+  to { transform: rotate(360deg) }
+}
+
 .demo-open {
   margin: 14px 0 0
 }
