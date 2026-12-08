@@ -98,6 +98,14 @@
     }
   ],
   "changelog": [{
+      "v": "1.2.7",
+      "date": "8 Dec 2026",
+      "items": [
+        ["new", "Notification Bar teaser in the review widget builder, previewing the Pro notification layout"],
+        ["imp", "Few minor bug fixes & improvements"]
+      ]
+    },
+    {
       "v": "1.2.6",
       "date": "3 Dec 2026",
       "items": [
@@ -231,6 +239,25 @@
     }
   ],
   "proChangelog": [{
+      "v": "1.2.0",
+      "date": "8 Dec 2026",
+      "items": [
+        ["new", "Notification Bar - show real Trustpilot reviews as small social proof notifications in a corner of your site"],
+        ["new", "Notification layout type in the Widget Builder, with its own settings and display rules"],
+        ["new", "Two notification templates - \u201cTrust Card\u201d (light) and \u201cGlass Capsule\u201d (dark)"],
+        ["new", "Template picker, accent color and 4-corner position picker"],
+        ["new", "Timing controls - initial delay, display duration, gap between notifications and loop"],
+        ["new", "Behavior options - max reviews per view, close button, dismiss for a number of days and click action"],
+        ["new", "Display Rules tab - show notifications sitewide or on selected pages, with device targeting"],
+        ["new", "Active toggle on widget cards with a one-line rules summary and conflict hint when another notification is already active"],
+        ["new", "Page search endpoint for quickly finding pages in display rules"],
+        ["imp", "REST API permission hardening on all widget routes (admin capability required)"],
+        ["imp", "Capsule text contrast"],
+        ["fix", "Page search returning wrong results"],
+        ["imp", "Few minor bug fixes & improvements"]
+      ]
+    },
+    {
       "v": "1.1.0",
       "date": "3 Dec 2026",
       "items": [
