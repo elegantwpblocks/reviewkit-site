@@ -98,6 +98,17 @@
     }
   ],
   "changelog": [{
+      "v": "1.2.8",
+      "date": "25 Dec 2026",
+      "items": [
+        ["new", "Widget Builder previews Pro carousel options - Arrow Position, Pagination Position, Scrollbar pagination and the Coverflow and Cards effects"],
+        ["new", "Visual position picker in the Widget Builder with mini previews"],
+        ["fix", "Page scrolling sideways on small screens when a carousel effect was active"],
+        ["fix", "Cron Error while fetching reviews"],
+        ["imp", "Few minor bug fixes & improvements"]
+      ]
+    },
+    {
       "v": "1.2.7",
       "date": "8 Dec 2026",
       "items": [
@@ -239,6 +250,27 @@
     }
   ],
   "proChangelog": [{
+      "v": "1.2.1",
+      "date": "25 Dec 2026",
+      "items": [
+        ["new", "Arrow Position option for carousels with a visual picker - Default, Outer, Top Left, Top Center, Top Right, Bottom Left, Bottom Center and Bottom Right"],
+        ["new", "Pagination Position option for carousels with a visual picker - works with bullets, fraction, progress bar and scrollbar"],
+        ["new", "Scrollbar pagination type for carousels"],
+        ["new", "Effect option for carousels - Default (Slide), Coverflow and Cards"],
+        ["new", "Coverflow settings - rotate, stretch, depth, modifier, scale and slide shadows"],
+        ["new", "Cards settings - offset per card, rotate per card, rotate cards and slide shadows"],
+        ["new", "Arrow position, pagination position, effect and effect settings in Settings > Carousel Options"],
+        ["imp", "Arrows and pagination never overlap when placed on the same side of the carousel"],
+        ["imp", "Slides Per View accepts decimal values (for example 1.2) to show a peek of the next review"],
+        ["imp", "Carousel loop is turned off automatically when there are too few reviews for the selected effect"],
+        ["imp", "Older carousel widgets get the new carousel options filled in automatically when edited"],
+        ["imp", "Settings are validated on save, so unsupported values fall back to the default"],
+        ["fix", "Autoplay Delay set in Carousel Options was ignored on the frontend - existing widgets keep their saved delay"],
+        ["fix", "Carousel options not loading defaults when opening the Widget Builder for the first time"],
+        ["imp", "Requires Reviewkit (free) with carousel controls support for the new positions and effects - older versions keep the current layout"]
+      ]
+    },
+    {
       "v": "1.2.0",
       "date": "8 Dec 2026",
       "items": [
